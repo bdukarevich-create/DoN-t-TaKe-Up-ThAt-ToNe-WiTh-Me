@@ -7,3 +7,6 @@ Day by Day log:
 
 
 Day 1: Started making intro and defining some variables.
+
+
+Day 2: If...else statements. I start trying to figure those out.
