@@ -1,0 +1,38 @@
+#include <iostream>
+using namespace std;
+int main() {
+cout << "Say hello to spencer \n";
+cout << "Spencer here, has one goal: to make math more miserable than it already is. \n";
+cout << "Beware. He has a few rules. #1, do not divide by zero. This is the ultimate unforgivable sin.\n";
+cout << "Do not do basic math. he gets very angry. He will make you pay. \n";
+// right about now i realized that std::cout is safer than using cout << so ill just stay with std::cout from now on.
+// lets define variables i guess!!!
+double value1;
+double value2;
+char operation;
+std::cout << "Enter your first number!\n";
+std::cin >> value1;
+std::cout << "Thank you very much. At this time, please enter your operator (not the surgeon)\n";
+std::cin >> operation;
+std::cout << "Okay. Now lets get this last bit over with. Please enter your final digit.";
+std::cin >> value2;
+std::cout << "Your input has been duly noted. Your answer is:";
+
+// I am gonna add some if...else statements to give him his attitude. 
+if (value1 == 0 || value2 ==0)
+{std::cout<<"No. No. NOOOOOO. I left a special part of text here from me, the creator. What are you doing?!?!\n";
+}
+  else if (operation=='/' && (value1==0||value2==0))
+    {std::cout<<"Are you testing the calculator or my patience?\n";}
+else if (value1==2 && value2==2) {
+  std::cout<< "Do your own preschool math!\n";
+}
+else if (value1==1 && value2==1) {
+  std::cout<<"Well. Thats it for my faith in humanity!\n";
+}
+// EASTER EGG TIME!!!!!!!!!!!!!! YEAH!!!!!!!!!!
+else if (value1==3 && operation=='+' && value2==20)
+{std::cout<<" You have entered the sacred combination. You have summoned the cation, who is very pawsitive. Meow.\n";}
+else if (value1==value2 &&(operation=='-'))
+{std::cout<<"Subtracting a number from itself. Hmm. Look at this genius!\n";}
+}
