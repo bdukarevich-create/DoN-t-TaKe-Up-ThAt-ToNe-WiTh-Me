@@ -1,4 +1,5 @@
 #include <iostream>
+#include <string>
 using namespace std;
 int main() {
 cout << "Say hello to spencer \n";
@@ -10,6 +11,11 @@ cout << "Do not do basic math. he gets very angry. He will make you pay. \n";
 double value1;
 double value2;
 char operation;
+char cont;
+double opt;
+
+//the loop of doom!!! (not really. just keeps math going, or at least it should)
+do{
 std::cout << "Enter your first number!\n";
 std::cin >> value1;
 std::cout << "Thank you very much. At this time, please enter your operator (not the surgeon)\n";
@@ -35,4 +41,16 @@ else if (value1==3 && operation=='+' && value2==20)
 {std::cout<<" You have entered the sacred combination. You have summoned the cation, who is very pawsitive. Meow.\n";}
 else if (value1==value2 &&(operation=='-'))
 {std::cout<<"Subtracting a number from itself. Hmm. Look at this genius!\n";}
+else if (value1==value2 &&(operation=='-'))
+{std::cout<<"Wisdom is chasing you, but you are faster. It's zero, genius.";}
+//Math! Oh god, here we go. 
+else if (operation =='+')
+{std::cout<<value1+value2<<"\n";}
+else if (operation == '-')
+{std::cout<<value1-value2<<"\n";}
+
+//asks if user wants to continue
+std::cout<<"Would you like to do another calculation? (y/n) \n";
+std::cin>>cont;
+}while (cont== 'Y'|| cont== 'y');
 }
