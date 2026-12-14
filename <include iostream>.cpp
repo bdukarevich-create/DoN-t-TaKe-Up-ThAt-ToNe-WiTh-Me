@@ -54,24 +54,24 @@ do{
             std::cout<< "Question 1: what is 2+2 \n";
  std::cin>>tstans;
  if (tstans==4) {cout<<"Good. You have proven you can see the screen\n";}
- else {cout<<" I... I dont even know how you can get this wrong...\n";rage++;}
+ else {std::cout<<" I... I dont even know how you can get this wrong...\n";rage++;}
  
 
  std::cout<< "Question 2: What is 30-12? \n";
  std::cin>>tstans;
  if (tstans==28) {cout<<"Huh. Correct. Very good. You have proven you can think along with see the screen! \n";}
- else {cout<<" Okay. Please go back to preschool. I beg of you. \n";rage++;}
+ else {std::cout<<" Okay. Please go back to preschool. I beg of you. \n";rage++;}
 
 
  std::cout<<"Question 3: What is 9(9)\n";
  std::cin>>tstans;
  if (tstans==81) {cout<<"Third grade math. Congratulations!\n";}
- else {cout<<"It is mildly more understandable how you can get this wrong, but come on!"; rage++;}
+ else {std::cout<<"It is mildly more understandable how you can get this wrong, but come on!"; rage++;}
 
  std::cout<<"Question 4: What is 3(30+8/2)\n";
  std::cin>>tstans;
  if (tstans==102) {cout<<"Now were goin' somwhere!";}
- else {cout<<"Order of operations. What can I say? Wrong."; rage++;}
+ else {std::cout<<"Order of operations. What can I say? Wrong."; rage++;}
 
 
  std::cout<<"Question 5: Given the diagram, and assuming this is a triangle, find the hypotenuse. Round to the nearest whole number. \n";
@@ -90,20 +90,20 @@ do{
                   3
 
   )"<<"\n";
-  std:cin>>tstans;
+  std::cin>>tstans;
   if (tstans==6) {std::cout<< "Nice. you are really starting to get up there.";}
   else {std::cout<<"I guess I can forgive you for getting this wrong. But no more!";rage++;}
 
 
   std::cout<<"Question 6: Given these two side lengths, what is the minimum required side length to make this a triangle, assuming the largest side is the hypoteneuse. Side 1 is 40, side 2 is 26. \n";
-  std:cin>>tstans;
+  std::cin>>tstans;
   if (tstans==15) {std::cout<<" Okay. We are now on to Geometry stuff.";}
   else {std::cout<<"Understandable that you would get this wrong... but did I mention that this is a quiz in which you can use a calculator?"; rage++;}
 
 
 std::cout<<"Question 7: A right triangle has legs of length 9 and 12. What is the radius of the largest circle that can fit completely inside it (the inradius)?\n";
 std::cin>>tstans;
-if (tstans==3) {std::cout<<"To be fully honest with you, I have no idea how to do this. Ill take off a rage point, since you got it right"; rage--;}
+if (tstans==3) {std::cout<<"To be fully honest with you, I have no idea how to do this. Ill take off a rage point, since you got it right\n"; rage--;}
 else {std::cout<<"Not even a problem if you get this wrong. I still have to add a rage point for this though. \n"; rage++;}
 
 std::cout<<"Alright. You have gotten to question 8: A rectangular box has length 3, width 4, and height 12. What is the straight-line distance from the bottom-front-left corner to the top-back-right corner?\n";
@@ -117,7 +117,7 @@ std::cin>>tstans;
 if (tstans==20) {std::cout<<"Nice. Can't even insult you!"; rage--;}
 else {std::cout<<"Wrong, I have no more insults. You are at a higher math level than I am at this point\n"; rage++;}
 
-std:cout<<"Question 10: A scalene triangle has side lengths 13, 14, and 15. What is its exact area?";
+std::cout<<"Question 10: A scalene triangle has side lengths 13, 14, and 15. What is its exact area?";
 std::cin>>tstans;
 if (tstans==20) {std::cout<<"Wow. You got through that! Dunno how. its magic!\n";rage--;}
 else{std::cout<<" You still got through despite a wrong answer\n"; rage--;}
