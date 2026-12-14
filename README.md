@@ -12,3 +12,6 @@ Day 1: Started making intro and defining some variables.
 Day 2: If...else statements. I start trying to figure those out.
 
 Day 3: Wow! You can commit code changes?!?!?! Just figured that out! Cool. 
+
+
+Day 4: I have no idea what just happened with code branches. Some chaos. Gonna make a rage meter.
