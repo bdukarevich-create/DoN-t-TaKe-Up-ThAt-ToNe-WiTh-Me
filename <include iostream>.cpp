@@ -4,8 +4,8 @@ using namespace std;
 int main() {
 cout << "Say hello to spencer \n";
 cout << "Spencer here, has one goal: to make math more miserable than it already is. \n";
-cout << "Beware. He has a few rules. #1, do not divide by zero. This is the ultimate unforgivable sin.\n";
-cout << "Do not do basic math. he gets very angry. He will make you pay. \n";
+cout << "Beware. He has a few rules.\n";
+cout << "Do not do basic math. he gets very angry. \n";
 // right about now i realized that std::cout is safer than using cout << so ill just stay with std::cout from now on.
 // lets define variables i guess!!!
 double value1;
@@ -38,16 +38,22 @@ else if (value1==1 && value2==1) {
 }
 // EASTER EGG TIME!!!!!!!!!!!!!! YEAH!!!!!!!!!!
 else if (value1==3 && operation=='+' && value2==20)
-{std::cout<<" You have entered the sacred combination. You have summoned the cation, who is very pawsitive. Meow.\n";}
+ {std::cout<<"Cation. Meow \n"}
 else if (value1==value2 &&(operation=='-'))
 {std::cout<<"Subtracting a number from itself. Hmm. Look at this genius!\n";}
-else if (value1==value2 &&(operation=='-'))
-{std::cout<<"Wisdom is chasing you, but you are faster. It's zero, genius.";}
+else if (value1==value2 &&(operation=='/'))
+{std::cout<<"Wisdom is chasing you, but you are faster. It's the same number, genius.";}
 //Math! Oh god, here we go. 
 else if (operation =='+')
 {std::cout<<value1+value2<<"\n";}
 else if (operation == '-')
 {std::cout<<value1-value2<<"\n";}
+else if (operaion == '/')
+{std::cout<<value1/value2<< "\n";}
+else if (operation == '*')
+std::cout<<value1*value2<<"\n";}
+else if {std::cout<<"Invalid operator \n";}
+
 
 //asks if user wants to continue
 std::cout<<"Would you like to do another calculation? (y/n) \n";
