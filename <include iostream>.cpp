@@ -212,9 +212,9 @@ else if (operation == '-')
   else if (operation =='*')
   {std::cout<<value1*value2<<"\n";}
   else if (operation == '/')
-  {std::cout<<value1/value2<<"\n"
+  {std::cout<<value1/value2<<"\n";}
 else if ()
-    {std::cout<<"Okay, thats enough. Not a currently valid operator \n"
+    {std::cout<<"Okay, thats enough. Not a currently valid operator \n";}
 
 //asks if user wants to continue with my calc. 
 std::cout<<"Would you like to do another calculation? (y/n) \n";
