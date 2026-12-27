@@ -59,7 +59,7 @@ do{
 
  std::cout<< "Question 2: What is 30-12? \n";
  std::cin>>tstans;
- if (tstans==28) {cout<<"Huh. Correct. Very good. You have proven you can think along with see the screen! \n";}
+ if (tstans==18) {cout<<"Huh. Correct. Very good. You have proven you can think along with see the screen! \n";}
  else {std::cout<<" Okay. Please go back to preschool. I beg of you. \n";rage++;}
 
 
@@ -209,6 +209,12 @@ else if (operation =='+')
 {std::cout<<value1+value2<<"\n";}
 else if (operation == '-')
 {std::cout<<value1-value2<<"\n";}
+  else if (operation =='*')
+  {std::cout<<value1*value2<<"\n";}
+  else if (operation == '/')
+  {std::cout<<value1/value2<<"\n"
+else if ()
+    {std::cout<<"Okay, thats enough. Not a currently valid operator \n"
 
 //asks if user wants to continue with my calc. 
 std::cout<<"Would you like to do another calculation? (y/n) \n";
