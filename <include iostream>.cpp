@@ -213,7 +213,7 @@ else if (operation == '-')
   {std::cout<<value1*value2<<"\n";}
   else if (operation == '/')
   {std::cout<<value1/value2<<"\n";}
-else if ()
+else if (operation != '+'&& operation != '-'&& operation !='*'&& operation !='/')
     {std::cout<<"Okay, thats enough. Not a currently valid operator \n";}
 
 //asks if user wants to continue with my calc. 
